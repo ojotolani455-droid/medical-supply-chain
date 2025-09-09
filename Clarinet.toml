@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.clinic-supply-chain]
+path = 'contracts/clinic-supply-chain.clar'
+clarity_version = 3
+epoch = 3.1
+
 [contracts.supply-chain-manager]
 path = 'contracts/supply-chain-manager.clar'
 clarity_version = 3
